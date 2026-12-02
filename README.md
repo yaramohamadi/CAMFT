@@ -179,14 +179,11 @@ For questions about the code, please open an
 The paper is currently under review. Stay tuned for updated citation.
 
 ```bibtex
-@misc{bahram2026continuousadversarialmeanflow,
-      title={Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization}, 
-      author={Yara Bahram and Zahra Dehghani and Mélodie Desbos and Eric Granger and Pablo Piantanida and Mohammadhadi Shateri},
-      year={2026},
-      eprint={2608.19540},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2608.19540}, 
+@article{bahram2026continuous,
+  title={Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization},
+  author={Bahram, Yara and Dehghani, Zahra and Desbos, M{\'e}lodie and Granger, Eric and Piantanida, Pablo and Shateri, Mohammadhadi},
+  journal={arXiv preprint arXiv:2608.19540},
+  year={2026}
 }
 ```
 
