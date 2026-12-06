@@ -179,11 +179,12 @@ For questions about the code, please open an
 The paper is currently under review. Stay tuned for updated citation.
 
 ```bibtex
-@article{bahram2026continuous,
+@inproceedings{bahram2027continuous,
   title={Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization},
   author={Bahram, Yara and Dehghani, Zahra and Desbos, M{\'e}lodie and Granger, Eric and Piantanida, Pablo and Shateri, Mohammadhadi},
-  journal={arXiv preprint arXiv:2608.19540},
-  year={2026}
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  note={Accepted for publication}
 }
 ```
 
