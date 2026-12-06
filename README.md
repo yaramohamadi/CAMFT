@@ -176,8 +176,6 @@ For questions about the code, please open an
 
 ## Citation
 
-The paper is currently under review. Stay tuned for updated citation.
-
 ```bibtex
 @inproceedings{bahram2027continuous,
   title={Continuous Adversarial MeanFlow for Few-Step Generative Adaptation from Any Parameterization},
